@@ -46,4 +46,4 @@ print("\nABC est un triangle rectangle :",Triangle_rectangle)
 #DAns le contexte on a dit que Le point D est l’image de C par la translation de vecteur −−→BC
 #Ce qui veut donc dire que les points D ,C et B sont tout justement alignés Par conséquent ABCD ne peut pas être un quadrilatère
 #Je ne peux donc pas faire la question N°6 
-#FIN
+#FIN# Revise le Jour 3
